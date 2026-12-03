@@ -1,2 +1,3 @@
 this is my local readme
 adding -u now...
+checking git push 
